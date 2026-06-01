@@ -194,7 +194,7 @@
     {
       "title": "another one",
       "price": 20,
-      "stock": 5,
+      "stock": 3,
       "category": "others",
       "brand": "new",
       "description": "ablablablabablabalbalbalbalablabalablablabalabalb jskadnksja nfkdls f jkadask d kjsafnd jnfksd nsf",
@@ -391,6 +391,42 @@
       "address": "Seller HQ",
       "date": "2026-06-01T20:17:11.163Z",
       "id": "ySQ8_TFDz2k"
+    },
+    {
+      "userId": "seller001",
+      "items": [
+        {
+          "productId": "0O3VsX252f0",
+          "title": "another one",
+          "thumbnail": "https://fmcdn.alqaheranews.net/937acac0-3359-11f1-ad55-69914086fb75-file-1775659524452-11658892?&w=700&compress=80&gravity=face",
+          "price": 20,
+          "quantity": 1
+        }
+      ],
+      "total": 20,
+      "status": "pending",
+      "paymentMethod": "paypal",
+      "address": "Seller HQ",
+      "date": "2026-06-01T21:21:47.082Z",
+      "id": "FWG6Pm6nCUg"
+    },
+    {
+      "userId": "seller001",
+      "items": [
+        {
+          "productId": "0O3VsX252f0",
+          "title": "another one",
+          "thumbnail": "https://fmcdn.alqaheranews.net/937acac0-3359-11f1-ad55-69914086fb75-file-1775659524452-11658892?&w=700&compress=80&gravity=face",
+          "price": 20,
+          "quantity": 1
+        }
+      ],
+      "total": 20,
+      "status": "pending",
+      "paymentMethod": "paypal",
+      "address": "Seller HQ",
+      "date": "2026-06-01T21:21:50.004Z",
+      "id": "CElAMANWJCY"
     }
   ],
   "cartItems": [
@@ -438,6 +474,15 @@
       "quantity": 1,
       "userId": "2C9uIuZTCzM",
       "id": "J7nN4bvjQ58"
+    },
+    {
+      "productId": "0O3VsX252f0",
+      "title": "another one",
+      "thumbnail": "https://fmcdn.alqaheranews.net/937acac0-3359-11f1-ad55-69914086fb75-file-1775659524452-11658892?&w=700&compress=80&gravity=face",
+      "price": 20,
+      "quantity": 1,
+      "userId": "seller001",
+      "id": "laTp11-yuhU"
     }
   ],
   "wishlist": [],

@@ -150,7 +150,7 @@ body[data-bs-theme="dark"] .border {
 }
 
 body[data-bs-theme="dark"] select,
-body[data-bs-theme="dark"] input {
+body[data-bs-theme="dark"] input:not(.form-check-input) {
   background-color: #1e1e1e;
   color: #e5e5e5;
 }
@@ -203,4 +203,26 @@ body[data-bs-theme="dark"] .filter-pill span {
 body[data-bs-theme="dark"] .filter-pill select option {
   background-color: #1e1e1e !important;
   color: #ffffff !important;
+}
+
+.form-check-input[type="radio"] {
+  appearance: auto !important;
+  -webkit-appearance: auto !important;
+  width: 1rem !important;
+  height: 1rem !important;
+  margin-top: 0.25rem !important;
+  background-color: #fff !important;
+  border: 1px solid #adb5bd !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+body[data-bs-theme="dark"] .form-check-input[type="radio"] {
+  background-color: #2b2b2b !important;
+  border-color: #666 !important;
+}
+
+.form-check-input[type="radio"]:checked {
+  background-color: #0d6efd !important;
+  border-color: #0d6efd !important;
 }
