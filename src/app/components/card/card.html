@@ -1,0 +1,41 @@
+<div class="card h-100 border-0 bg-transparent">
+  
+  <!-- Wishlist button -->
+  <button class="btn btn-sm position-absolute top-0 end-0 mt-1 me-1 border-0 bg-transparent"
+    style="font-size: 1.2rem; z-index: 1; padding: 0.25rem 0.5rem;"
+    (click)="toggleWishlist()">
+    {{ inWishlist() ? '❤️' : '🤍' }}
+  </button>
+
+  <div class="bg-light rounded-3 mb-3 position-relative"
+    style="aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+    <img [src]="product.thumbnail" [alt]="product.title" class="img-fluid p-3"
+      style="object-fit: contain; max-height: 100%;" appZoom>
+  </div>
+
+  <div class="p-0">
+    <h5 class="fw-semibold mb-1">{{ product.title }}</h5>
+    <p class="small text-muted mb-2">{{ product.description | shortDesc:5 }}</p>
+    <p class="fw-bold mb-2">€{{ product.price }}</p>
+
+    @switch (product.stock) {
+      @case (0) { <p class="text-danger fw-bold small">Out of Stock</p> }
+      @case (1) { <p class="text-warning fw-bold small">Last Piece!</p> }
+      @default  { <p class="text-success fw-bold small">{{ product.stock }} in stock</p> }
+    }
+
+    @if (message) {
+      <p class="text-success small">{{ message }}</p>
+    }
+
+    <div class="mt-auto">
+      <input type="number" class="form-control form-control-sm mb-2" [(ngModel)]="quantity"
+        [min]="1" [max]="product.stock" [disabled]="product.stock === 0">
+      <button class="btn w-100 mb-2 btn-sm" (click)="buy()" [disabled]="product.stock === 0"
+        [ngClass]="{ 'btn-secondary': product.stock === 0, 'btn-warning': product.stock === 1, 'btn-primary': product.stock > 1 }">
+        Add to Cart
+      </button>
+      <a [routerLink]="['/products', product.id]" class="btn btn-outline-secondary w-100 btn-sm">View Details</a>
+    </div>
+  </div>
+</div>

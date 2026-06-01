@@ -1,0 +1,25 @@
+<div class="row mt-3">
+  <div class="col-12 d-flex justify-content-between align-items-center mb-4">
+    <h3 class="mb-0">My Wishlist</h3>
+    <a routerLink="/products" class="btn btn-outline-secondary btn-sm"
+      style="padding: 0.25rem 0.75rem;">Continue Shopping</a>
+  </div>
+
+  @if (loading()) {
+    <div class="col-12 text-center mt-5">
+      <p class="text-muted">Loading...</p>
+    </div>
+  } @else if (products().length === 0) {
+    <div class="col-12 text-center mt-5">
+      <p class="text-muted">Your wishlist is empty.</p>
+      <a routerLink="/products" class="btn btn-primary btn-sm"
+        style="padding: 0.25rem 0.75rem;">Browse Products</a>
+    </div>
+  } @else {
+    @for (product of products(); track product.id) {
+      <div class="col-md-3 col-sm-6 mb-4">
+        <app-card [product]="product"></app-card>
+      </div>
+    }
+  }
+</div>

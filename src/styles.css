@@ -1,1 +1,206 @@
-/* You can add global styles to this file, and also import other style files */
+/* Import Bootstrap and Google Fonts */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
+
+/* Global Styles - Scandinavian/Japanese Minimalist */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  background-color: #e5e5e5;
+  color: #1a1a1a;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Light mode (default) */
+body:not([data-bs-theme="dark"]) {
+  background-color: #e5e5e5;
+  color: #1a1a1a;
+}
+
+/* Dark mode */
+body[data-bs-theme="dark"] {
+  background-color: #121212;
+  color: #e5e5e5;
+}
+
+body[data-bs-theme="dark"] .navbar,
+body[data-bs-theme="dark"] .card,
+body[data-bs-theme="dark"] .filter-pill {
+  background-color: #1e1e1e;
+  color: #e5e5e5;
+}
+
+/* Decorative striped bar at the very top - stacked vertically */
+.decorative-stripes {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  /* NO position:fixed — it scrolls with the page naturally */
+}
+
+/* Stripe 1 - Thickest */
+.stripe-1 {
+  background-color: #1a1a1a;
+  height: 8px;
+  width: 100%;
+}
+
+/* Gap 1 - background color shows through */
+.gap-1 {
+  height: 4px;
+  width: 100%;
+}
+
+/* Stripe 2 - Thinner */
+.stripe-2 {
+  background-color: #1a1a1a;
+  height: 5px;
+  width: 100%;
+}
+
+/* Gap 2 */
+.gap-2 {
+  height: 3px;
+  width: 100%;
+}
+
+/* Stripe 3 - Even thinner */
+.stripe-3 {
+  background-color: #1a1a1a;
+  height: 3px;
+  width: 100%;
+}
+
+/* Gap 3 */
+.gap-3 {
+  height: 2px;
+  width: 100%;
+}
+
+/* Stripe 4 - Thinnest */
+.stripe-4 {
+  background-color: #1a1a1a;
+  height: 2px;
+  width: 100%;
+}
+
+body[data-bs-theme="dark"] .stripe-1,
+body[data-bs-theme="dark"] .stripe-2,
+body[data-bs-theme="dark"] .stripe-3,
+body[data-bs-theme="dark"] .stripe-4 {
+  background-color: #e5e5e5;
+}
+
+/* Container adjustments - more whitespace */
+.container {
+  max-width: 1400px;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Typography - clean and spacious */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: 3.5rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+}
+
+.lead-text {
+  font-size: 1.125rem;
+  color: #4a4a4a;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+body[data-bs-theme="dark"] .lead-text {
+  color: #a0a0a0;
+}
+
+/* Utility classes */
+.text-muted-light {
+  color: #6c6c6c;
+}
+
+
+body[data-bs-theme="dark"] .bg-white {
+  background-color: #1e1e1e !important;
+}
+
+body[data-bs-theme="dark"] .border {
+  border-color: #444 !important;
+}
+
+body[data-bs-theme="dark"] select,
+body[data-bs-theme="dark"] input {
+  background-color: #1e1e1e;
+  color: #e5e5e5;
+}
+
+body[data-bs-theme="dark"] select option {
+  background-color: #1e1e1e;
+}
+
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+.form-select {
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+  outline: none;
+}
+
+.navbar {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.btn {
+  border-radius: 8px !important;
+}
+
+body[data-bs-theme="dark"] .filter-pill {
+  background-color: #1e1e1e !important;
+  border-color: #555 !important;
+}
+
+body[data-bs-theme="dark"] .filter-pill select,
+body[data-bs-theme="dark"] .filter-pill input,
+body[data-bs-theme="dark"] .filter-pill span {
+  color: #ffffff !important;
+  background: transparent !important;
+}
+
+body[data-bs-theme="dark"] .filter-pill select option {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}

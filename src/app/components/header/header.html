@@ -1,0 +1,43 @@
+<!-- Stripes outside nav — they scroll away -->
+<!-- <div class="decorative-stripes">
+  <div class="stripe-1"></div><div class="gap-1"></div>
+  <div class="stripe-2"></div><div class="gap-2"></div>
+  <div class="stripe-3"></div><div class="gap-3"></div>
+  <div class="stripe-4"></div>
+</div> -->
+
+<!-- Only this sticks -->
+<nav class="navbar">
+  <div class="nav-row">
+    <a class="navbar-brand fw-bold" routerLink="/home">MyStore</a>
+
+    <div class="nav-center">
+      <a class="nav-link" routerLink="/home">Home</a>
+      <a class="nav-link" routerLink="/products">Products</a>
+      @if (auth.isLoggedIn()) {
+        <a class="nav-link" routerLink="/cart">Cart </a>
+        <a class="nav-link" routerLink="/wishlist">Wishlist </a>
+        <a class="nav-link" routerLink="/orders">My Orders</a>
+        @if (auth.isAdmin()) {
+          <a class="nav-link text-danger fw-bold" routerLink="/admin">Admin Panel</a>
+        }
+        @if (auth.isSeller()) {
+          <a class="nav-link text-success fw-bold" routerLink="/seller">Seller Panel</a>
+        }
+        <a class="nav-link small" routerLink="/profile">Hi, {{ auth.getCurrentUser()?.name }}</a>
+      } @else {
+        <a class="nav-link" routerLink="/login">Login</a>
+        <a class="btn btn-primary btn-sm" routerLink="/register">Register</a>
+      }
+    </div>
+
+    <div class="nav-right">
+      @if (auth.isLoggedIn()) {
+        <button class="btn btn-outline-danger btn-sm" (click)="logout()">Logout</button>
+      }
+      <button class="btn btn-outline-secondary btn-sm" (click)="toggleTheme()">
+        {{ isDark ? 'Light Mode' : 'Dark Mode' }}
+      </button>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,100 @@
+<div class="row mt-3">
+  <div class="col-md-4">
+    <div class="card p-4 mb-4">
+      <div class="text-center mb-3">
+        <div class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center"
+          style="width:80px;height:80px;font-size:2rem">
+          {{ user?.name?.charAt(0) | uppercase }}
+        </div>
+        <h5 class="mt-2">{{ user?.name }}</h5>
+        <span class="badge bg-secondary">{{ user?.role | titlecase }}</span>
+      </div>
+
+      @if (successMessage) {
+        <div class="alert alert-success py-2">{{ successMessage }}</div>
+      }
+
+      @if (!editMode) {
+        <table class="table table-sm">
+          <tbody>
+            <tr><td class="text-muted">Email</td><td>{{ user?.email }}</td></tr>
+            <tr><td class="text-muted">Phone</td><td>{{ user?.phone }}</td></tr>
+            <tr><td class="text-muted">Address</td><td>{{ user?.address }}</td></tr>
+          </tbody>
+        </table>
+        <button class="btn btn-outline-primary w-100 btn-sm" (click)="editMode = true">Edit Profile</button>
+      } @else {
+        <form [formGroup]="profileForm" (ngSubmit)="saveProfile()">
+  <div class="mb-2">
+    <label class="form-label small fw-bold">Name</label>
+    <input type="text" class="form-control form-control-sm"
+      placeholder="Name" formControlName="name">
+    @if (profileForm.get('name')?.invalid && profileForm.get('name')?.touched) {
+      <p class="text-danger small mb-0">At least 3 letters required</p>
+    }
+  </div>
+  <div class="mb-2">
+    <label class="form-label small fw-bold">Phone</label>
+    <input type="text" class="form-control form-control-sm"
+      placeholder="Phone" formControlName="phone">
+  </div>
+  <div class="mb-2">
+    <label class="form-label small fw-bold">Address</label>
+    <input type="text" class="form-control form-control-sm"
+      placeholder="Address" formControlName="address">
+  </div>
+  <hr class="my-2">
+  <p class="small text-muted mb-1">Change Password (optional)</p>
+  <div class="mb-2">
+    <label class="form-label small fw-bold">New Password</label>
+    <input type="password" class="form-control form-control-sm"
+      placeholder="Leave blank to keep current" formControlName="newPassword">
+  </div>
+  <div class="mb-3">
+    <label class="form-label small fw-bold">Confirm Password</label>
+    <input type="password" class="form-control form-control-sm"
+      placeholder="Confirm new password" formControlName="confirmPassword">
+  </div>
+  <div class="btn-group w-100 mt-1" role="group">
+  <button type="submit" class="btn btn-success btn-sm" style="padding: 0.25rem 0.75rem;"
+    [disabled]="profileForm.invalid">Save</button>
+  <button type="button" class="btn btn-outline-secondary btn-sm" style="padding: 0.25rem 0.75rem;"
+    (click)="editMode = false">Cancel</button>
+</div>
+</form>
+      }
+
+      @if (user?.role === 'admin') {
+        <a routerLink="/admin" class="btn btn-danger w-100 mt-2 btn-sm">Go to Admin Panel</a>
+      }
+      @if (user?.role === 'seller') {
+        <a routerLink="/seller" class="btn btn-success w-100 mt-2 btn-sm">Go to Seller Panel</a>
+      }
+    </div>
+  </div>
+
+  <div class="col-md-8">
+    <h5 class="mb-3">My Orders</h5>
+    @if (orders.length === 0) {
+      <p class="text-muted">No orders yet.</p>
+    } @else {
+      @for (order of orders; track order.id) {
+        <div class="card mb-3">
+          <div class="card-header d-flex justify-content-between align-items-center">
+            <small class="text-muted">{{ order.date | date:'mediumDate' }}</small>
+            <span class="badge {{ getStatusClass(order.status) }}">{{ order.status | titlecase }}</span>
+          </div>
+          <div class="card-body py-2">
+            @for (item of order.items; track item.productId) {
+              <div class="d-flex justify-content-between border-bottom py-1 small">
+                <span>{{ item.title }}</span>
+                <span>{{ item.quantity }} x ${{ item.price }}</span>
+              </div>
+            }
+            <div class="text-end mt-2 fw-bold">Total: ${{ order.total | number:'1.2-2' }}</div>
+          </div>
+        </div>
+      }
+    }
+  </div>
+</div>

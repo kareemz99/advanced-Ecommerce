@@ -1,0 +1,73 @@
+.hero-section {
+  padding: 4rem 0 6rem 0;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+  color: #1a1a1a;
+}
+
+.hero-description {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #3a3a3a;
+  margin-bottom: 2rem;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: transparent;
+  border: 1px solid #1a1a1a;
+  padding: 0.75rem 2rem;
+  border-radius: 100px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1a1a1a;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.hero-btn:hover {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 2rem 0 3rem 0;
+  }
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .hero-description {
+    font-size: 1rem;
+  }
+}
+
+/* Dark mode — needs :host to pierce encapsulation */
+:host-context([data-bs-theme="dark"]) .hero-title {
+  color: #e5e5e5;
+}
+
+:host-context([data-bs-theme="dark"]) .hero-description {
+  color: #b0b0b0;
+}
+
+:host-context([data-bs-theme="dark"]) .hero-btn {
+  border-color: #e5e5e5;
+  color: #e5e5e5;
+}
+
+:host-context([data-bs-theme="dark"]) .hero-btn:hover {
+  background-color: #e5e5e5;
+  color: #1a1a1a;
+}

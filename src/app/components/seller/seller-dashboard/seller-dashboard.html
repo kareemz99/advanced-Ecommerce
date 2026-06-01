@@ -1,0 +1,27 @@
+<div class="mt-3">
+  <h3 class="mb-4">Seller Dashboard</h3>
+
+  <div class="row g-4 mb-4">
+    <div class="col-md-6">
+      <div class="card text-center p-3 border-success">
+        <h2 class="text-success">{{ myProducts.length }}</h2>
+        <p class="mb-0">My Products</p>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card text-center p-3 border-primary">
+        <h2 class="text-primary">{{ myOrders.length }}</h2>
+        <p class="mb-0">Orders with My Products</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-3">
+    <div class="col-md-6">
+      <a routerLink="/seller/products" class="btn btn-outline-success w-100 p-3">Manage My Products</a>
+    </div>
+    <div class="col-md-6">
+      <a routerLink="/seller/orders" class="btn btn-outline-primary w-100 p-3">View Orders</a>
+    </div>
+  </div>
+</div>

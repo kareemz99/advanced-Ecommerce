@@ -1,0 +1,72 @@
+<!-- Filters row -->
+<div class="row mb-4">
+  <div class="col-12">
+    <div class="d-flex gap-2 align-items-center flex-wrap">
+
+      <!-- Category Filter -->
+      <div class="filter-pill">
+        <select [(ngModel)]="selectedCategory" (change)="applyFilters()">
+          <option value="all">Category: All Categories</option>
+          @for (cat of categories; track cat) {
+            <option [value]="cat">Category: {{ cat | titlecase }}</option>
+          }
+        </select>
+      </div>
+
+      <!-- Brand Filter -->
+      <div class="filter-pill">
+        <select [(ngModel)]="selectedBrand" (change)="applyFilters()">
+          <option value="all">Brand: All Brands</option>
+          @for (brand of brands; track brand) {
+            <option [value]="brand">Brand: {{ brand }}</option>
+          }
+        </select>
+      </div>
+
+      <!-- Price Filter -->
+      <div class="filter-pill">
+        <span class="small me-1">Price:</span>
+        <input type="number" style="width: 65px;" placeholder="Min" [(ngModel)]="minPrice" (input)="applyFilters()">
+        <span class="small mx-1">-</span>
+        <input type="number" style="width: 65px;" placeholder="Max" [(ngModel)]="maxPrice" (input)="applyFilters()">
+      </div>
+
+      <!-- Sort Filter
+      <div class="filter-pill">
+        <select (change)="applyFilters()">
+          <option value="new">Sort: New In</option>
+          <option value="price-low">Sort: Price Low to High</option>
+          <option value="price-high">Sort: Price High to Low</option>
+        </select>
+      </div> -->
+
+      <!-- Search — last, pushed to end -->
+      <div class="filter-pill ms-auto">
+        <input type="text" style="width: 130px;" placeholder="Search..." [(ngModel)]="searchTerm" (input)="applyFilters()">
+        <span class="small ms-1">🔍</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Results count -->
+<div class="row mb-3">
+  <div class="col-12 text-end">
+    <small class="text-muted">{{ filteredProducts.length }} products</small>
+  </div>
+</div>
+
+<!-- Product grid -->
+<div class="row g-4">
+  @for (prod of filteredProducts; track prod.id) {
+    <div class="col-md-3 col-sm-6">
+      <app-card [product]="prod"></app-card>
+    </div>
+  }
+  @empty {
+    <div class="col-12 text-center text-muted mt-4">
+      <p>No products match your filters.</p>
+    </div>
+  }
+</div>

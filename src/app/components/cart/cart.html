@@ -1,0 +1,61 @@
+<div class="row">
+  <div class="col-md-8">
+    <h3 class="mb-4">Your Cart</h3>
+
+    @if (cartItems.length === 0) {
+      <div class="text-center mt-5">
+        <p class="text-muted">Your cart is empty.</p>
+        <a routerLink="/products" class="btn btn-primary">Go Shopping</a>
+      </div>
+    } @else {
+      @for (item of cartItems; track item.id) {
+        <div class="card mb-3">
+          <div class="row g-0 align-items-center">
+            <div class="col-3">
+              <img [src]="item.thumbnail" [alt]="item.title"
+                class="img-fluid rounded-start" style="height:100px;object-fit:cover" appZoom>
+            </div>
+            <div class="col-6 p-3">
+              <h5 class="mb-1">{{ item.title }}</h5>
+              <p class="text-success fw-bold mb-0">${{ item.price }}</p>
+            </div>
+            <div class="col-3 p-3 text-center">
+              <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+                <button class="btn btn-sm btn-outline-secondary" (click)="decreaseQty(item)">-</button>
+                <span class="fw-bold">{{ item.quantity }}</span>
+                <button class="btn btn-sm btn-outline-secondary" (click)="increaseQty(item)">+</button>
+              </div>
+              <p class="fw-bold text-primary mb-2">${{ item.price * item.quantity | number:'1.2-2' }}</p>
+              <button class="btn btn-sm btn-danger" (click)="removeItem(item)">Remove</button>
+            </div>
+          </div>
+        </div>
+      }
+      <button class="btn btn-outline-danger mt-2" (click)="clearCart()">Clear Cart</button>
+    }
+  </div>
+
+  <div class="col-md-4">
+    <div class="card p-4">
+      <h4>Order Summary</h4>
+      <hr>
+      <div class="d-flex justify-content-between mb-2">
+        <span>Items ({{ cartItems.length }})</span>
+        <span>${{ getTotal() | number:'1.2-2' }}</span>
+      </div>
+      <div class="d-flex justify-content-between mb-2">
+        <span>Shipping</span>
+        <span class="text-success">Free</span>
+      </div>
+      <hr>
+      <div class="d-flex justify-content-between fw-bold fs-5">
+        <span>Total</span>
+        <span>${{ getTotal() | number:'1.2-2' }}</span>
+      </div>
+      <a routerLink="/checkout" class="btn btn-success w-100 mt-3"
+        [class.disabled]="cartItems.length === 0">
+        Proceed to Checkout
+      </a>
+    </div>
+  </div>
+</div>

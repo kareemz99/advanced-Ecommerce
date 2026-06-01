@@ -1,0 +1,67 @@
+<div class="row justify-content-center mt-5">
+  <div class="col-md-6">
+    <div class="card p-4">
+      <h3 class="mb-4 text-center">Create Account</h3>
+
+      @if (errorMessage) {
+        <div class="alert alert-danger">{{ errorMessage }}</div>
+      }
+
+      <form [formGroup]="registerForm" (ngSubmit)="submit()">
+        <div class="form-floating mb-3">
+          <input type="text" class="form-control" id="name" placeholder="Name" formControlName="name">
+          <label for="name">Full Name</label>
+        </div>
+        <div [hidden]="name?.valid || name?.untouched">
+          @if (name?.errors?.['required']) { <p class="text-danger small">Name is required</p> }
+          @if (name?.errors?.['pattern']) { <p class="text-danger small">Name must be at least 3 letters</p> }
+        </div>
+
+        <div class="form-floating mb-3">
+          <input type="email" class="form-control" id="email" placeholder="Email" formControlName="email">
+          <label for="email">Email</label>
+        </div>
+        <div [hidden]="email?.valid || email?.untouched">
+          @if (email?.errors?.['required']) { <p class="text-danger small">Email is required</p> }
+          @if (email?.errors?.['email']) { <p class="text-danger small">Enter a valid email</p> }
+        </div>
+
+        <div class="form-floating mb-3">
+          <input type="password" class="form-control" id="password" placeholder="Password" formControlName="password">
+          <label for="password">Password</label>
+        </div>
+        <div [hidden]="password?.valid || password?.untouched">
+          @if (password?.errors?.['required']) { <p class="text-danger small">Password is required</p> }
+          @if (password?.errors?.['minlength']) { <p class="text-danger small">Password must be at least 6 characters</p> }
+        </div>
+
+        <div class="form-floating mb-3">
+          <input type="password" class="form-control" id="confirmedPassword" placeholder="Confirm Password" formControlName="confirmedPassword">
+          <label for="confirmedPassword">Confirm Password</label>
+        </div>
+        <div [hidden]="confirmedPassword?.untouched && !registerForm?.errors?.['unMatchedPass']">
+          @if (registerForm?.errors?.['unMatchedPass']) { <p class="text-danger small">Passwords do not match</p> }
+        </div>
+
+        <div class="form-floating mb-3">
+          <input type="text" class="form-control" id="phone" placeholder="Phone" formControlName="phone">
+          <label for="phone">Phone</label>
+        </div>
+        <div [hidden]="phone?.valid || phone?.untouched">
+          @if (phone?.errors?.['required']) { <p class="text-danger small">Phone is required</p> }
+        </div>
+
+        <div class="form-floating mb-3">
+          <input type="text" class="form-control" id="address" placeholder="Address" formControlName="address">
+          <label for="address">Address</label>
+        </div>
+        <div [hidden]="address?.valid || address?.untouched">
+          @if (address?.errors?.['required']) { <p class="text-danger small">Address is required</p> }
+        </div>
+
+        <button class="btn btn-primary w-100 mt-2" [disabled]="registerForm.invalid">Register</button>
+        <p class="text-center mt-3">Already have an account? <a routerLink="/login">Login</a></p>
+      </form>
+    </div>
+  </div>
+</div>

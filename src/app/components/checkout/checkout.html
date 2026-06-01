@@ -1,0 +1,87 @@
+@if (orderPlaced) {
+  <div class="text-center mt-5">
+    <h2 class="text-success">✅ Order Placed Successfully!</h2>
+    <p class="text-muted">Thank you for your order. You can track it in your order history.</p>
+    <a routerLink="/orders" class="btn btn-primary me-2">View Orders</a>
+    <a routerLink="/products" class="btn btn-outline-secondary">Continue Shopping</a>
+  </div>
+} @else {
+  <div class="row">
+    <div class="col-md-7">
+      <h3 class="mb-4">Checkout</h3>
+
+      <div class="card p-3 mb-3">
+        <h5>Delivery Address</h5>
+        <input type="text" class="form-control" [(ngModel)]="address" placeholder="Enter your address">
+      </div>
+
+      <div class="form-check">
+  <input class="form-check-input" type="radio" id="cash"
+    [ngModel]="paymentMethod()" (ngModelChange)="paymentMethod.set($event)"
+    [value]="'cash'" name="paymentMethod">
+  <label class="form-check-label" for="cash">Cash on Delivery</label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="radio" id="card"
+    [ngModel]="paymentMethod()" (ngModelChange)="paymentMethod.set($event)"
+    [value]="'card'" name="paymentMethod">
+  <label class="form-check-label" for="card">Credit Card</label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="radio" id="paypal"
+    [ngModel]="paymentMethod()" (ngModelChange)="paymentMethod.set($event)"
+    [value]="'paypal'" name="paymentMethod">
+  <label class="form-check-label" for="paypal">PayPal</label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="radio" id="wallet"
+    [ngModel]="paymentMethod()" (ngModelChange)="paymentMethod.set($event)"
+    [value]="'wallet'" name="paymentMethod">
+  <label class="form-check-label" for="wallet">Wallet</label>
+</div>
+
+      <div class="card p-3">
+        <h5>Order Items</h5>
+        @for (item of cartItems; track item.id) {
+          <div class="d-flex justify-content-between align-items-center py-2 border-bottom">
+            <div class="d-flex align-items-center gap-2">
+              <img [src]="item.thumbnail" [alt]="item.title" style="width:50px;height:50px;object-fit:cover" class="rounded">
+              <span>{{ item.title }}</span>
+            </div>
+            <span>{{ item.quantity }} x ${{ item.price }}</span>
+          </div>
+        }
+      </div>
+    </div>
+
+    <div class="col-md-5">
+      <div class="card p-4 mt-4">
+        <h4>Order Summary</h4>
+        <hr>
+        <div class="d-flex justify-content-between mb-2">
+          <span>Items ({{ cartItems.length }})</span>
+          <span>${{ getTotal() | number:'1.2-2' }}</span>
+        </div>
+        <div class="d-flex justify-content-between mb-2">
+          <span>Shipping</span>
+          <span class="text-success">Free</span>
+        </div>
+        <div class="d-flex justify-content-between mb-2">
+          <span>Payment</span>
+          <span>{{ paymentMethod() | titlecase }}</span>
+        </div>
+        <hr>
+        <div class="d-flex justify-content-between fw-bold fs-5">
+          <span>Total</span>
+          <span>${{ getTotal() | number:'1.2-2' }}</span>
+        </div>
+        <button class="btn btn-success w-100 mt-3"
+          [disabled]="cartItems.length === 0 || !address"
+          (click)="placeOrder()">
+          Place Order
+        </button>
+        <a routerLink="/cart" class="btn btn-outline-secondary w-100 mt-2">Back to Cart</a>
+      </div>
+    </div>
+  </div>
+}

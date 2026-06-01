@@ -1,0 +1,113 @@
+<div class="mt-3">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h3 class="mb-0">My Products</h3>
+    <div class="btn-group flex-shrink-0" role="group">
+      <button class="btn btn-success btn-sm" style="padding: 0.25rem 0.75rem;" (click)="showAddForm = !showAddForm">+ Add Product</button>
+      <a routerLink="/seller" class="btn btn-outline-secondary btn-sm" style="padding: 0.25rem 0.75rem;">Back</a>
+    </div>
+  </div>
+
+  @if (showAddForm) {
+    <div class="card p-4 mb-4">
+      <h5>Add New Product</h5>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Title</label>
+          <input type="text" class="form-control" [(ngModel)]="newProduct.title">
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Price</label>
+          <input type="number" class="form-control" [(ngModel)]="newProduct.price">
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Stock</label>
+          <input type="number" class="form-control" [(ngModel)]="newProduct.stock">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Category</label>
+          <input type="text" class="form-control" [(ngModel)]="newProduct.category">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Brand</label>
+          <input type="text" class="form-control" [(ngModel)]="newProduct.brand">
+        </div>
+        <div class="col-12">
+          <label class="form-label">Thumbnail URL</label>
+          <input type="text" class="form-control" [(ngModel)]="newProduct.thumbnail">
+        </div>
+        <div class="col-12">
+          <label class="form-label">Description</label>
+          <textarea class="form-control" rows="2" [(ngModel)]="newProduct.description"></textarea>
+        </div>
+      </div>
+      <div class="mt-3">
+        <div class="btn-group" role="group">
+          <button class="btn btn-success btn-sm" style="padding: 0.25rem 0.75rem;" (click)="addProduct()">Add</button>
+          <button class="btn btn-outline-secondary btn-sm" style="padding: 0.25rem 0.75rem;" (click)="showAddForm = false">Cancel</button>
+        </div>
+      </div>
+    </div>
+  }
+
+  @if (editingProduct) {
+    <div class="card p-4 mb-4">
+      <h5>Edit Product</h5>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Title</label>
+          <input type="text" class="form-control" [(ngModel)]="editingProduct.title">
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Price</label>
+          <input type="number" class="form-control" [(ngModel)]="editingProduct.price">
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Stock</label>
+          <input type="number" class="form-control" [(ngModel)]="editingProduct.stock">
+        </div>
+        <div class="col-12">
+          <label class="form-label">Description</label>
+          <textarea class="form-control" rows="2" [(ngModel)]="editingProduct.description"></textarea>
+        </div>
+      </div>
+      <div class="mt-3">
+        <div class="btn-group" role="group">
+          <button class="btn btn-success btn-sm" style="padding: 0.25rem 0.75rem;" (click)="saveEdit()">Save</button>
+          <button class="btn btn-outline-secondary btn-sm" style="padding: 0.25rem 0.75rem;" (click)="cancelEdit()">Cancel</button>
+        </div>
+      </div>
+    </div>
+  }
+
+  @if (myProducts.length === 0) {
+    <p class="text-muted text-center mt-4">You have no products yet. Add one above.</p>
+  } @else {
+    <table class="table table-bordered table-hover">
+      <thead class="table-dark">
+        <tr>
+          <th>Image</th>
+          <th>Title</th>
+          <th>Price</th>
+          <th>Stock</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (product of myProducts; track product.id) {
+          <tr>
+            <td><img [src]="product.thumbnail" style="width:50px;height:50px;object-fit:cover" class="rounded"></td>
+            <td>{{ product.title }}</td>
+            <td>${{ product.price }}</td>
+            <td>{{ product.stock }}</td>
+            <td>
+              <div class="btn-group" role="group">
+                <button class="btn btn-sm btn-warning" (click)="startEdit(product)">Edit</button>
+                <button class="btn btn-sm btn-danger" (click)="deleteProduct(product.id)">Delete</button>
+              </div>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+</div>
