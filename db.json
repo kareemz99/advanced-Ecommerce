@@ -1,0 +1,445 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Essence Mascara Lash Princess",
+      "description": "A popular mascara known for its volumizing and lengthening effects. Long-lasting and cruelty-free formula. bla bla bla bla ",
+      "category": "beauty",
+      "price": 9.99,
+      "discountPercentage": 10.48,
+      "rating": 2.56,
+      "sellerId": "seller001",
+      "stock": 97,
+      "tags": [
+        "beauty",
+        "mascara"
+      ],
+      "brand": "Essence",
+      "sku": "BEA-ESS-001",
+      "weight": 4,
+      "warrantyInformation": "1 week warranty",
+      "shippingInformation": "Ships in 3-5 business days",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Eleanor Collins",
+          "reviewerEmail": "eleanor.collins@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Lucas Gordon",
+          "reviewerEmail": "lucas.gordon@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "No return policy",
+      "minimumOrderQuantity": 1,
+      "images": [
+        "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp"
+    },
+    {
+      "id": "2",
+      "title": "Eyeshadow Palette with Mirror",
+      "description": "Versatile eyeshadow shades for stunning eye looks. Built-in mirror for on-the-go application.",
+      "category": "beauty",
+      "price": 19.99,
+      "sellerId": "seller001",
+      "discountPercentage": 5.5,
+      "rating": 3.28,
+      "stock": 38,
+      "tags": [
+        "beauty",
+        "eyeshadow"
+      ],
+      "brand": "Glamour Beauty",
+      "sku": "BEA-GLA-002",
+      "weight": 3,
+      "warrantyInformation": "1 month warranty",
+      "shippingInformation": "Ships in 1-2 business days",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Liam Garcia",
+          "reviewerEmail": "liam.garcia@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "30 days return policy",
+      "minimumOrderQuantity": 1,
+      "images": [
+        "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp"
+    },
+    {
+      "id": "3",
+      "title": "Powder Canister",
+      "description": "Suitable for all skin tones. Provides a smooth finish and helps control shine.",
+      "category": "beauty",
+      "price": 14.99,
+      "discountPercentage": 7.81,
+      "rating": 3.5,
+      "stock": 52,
+      "tags": [
+        "beauty",
+        "powder"
+      ],
+      "brand": "Velvet Touch",
+      "sku": "BEA-VEL-003",
+      "weight": 8,
+      "warrantyInformation": "2 year warranty",
+      "shippingInformation": "Ships in 1 week",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Sofia Hernandez",
+          "reviewerEmail": "sofia.hernandez@x.dummyjson.com"
+        },
+        {
+          "rating": 3,
+          "comment": "good ngl",
+          "date": "2026-06-01T20:11:48.690Z",
+          "reviewerName": "Seller",
+          "reviewerEmail": "seller@store.com"
+        }
+      ],
+      "returnPolicy": "60 days return policy",
+      "minimumOrderQuantity": 1,
+      "images": [
+        "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp"
+    },
+    {
+      "id": "4",
+      "title": "Red Lipstick",
+      "description": "A classic bold choice for adding color to your lips. Creamy smooth formula.",
+      "category": "beauty",
+      "price": 12.99,
+      "discountPercentage": 19.03,
+      "rating": 2.51,
+      "stock": 64,
+      "tags": [
+        "beauty",
+        "lipstick"
+      ],
+      "brand": "Chic Cosmetics",
+      "sku": "BEA-CHI-004",
+      "weight": 5,
+      "warrantyInformation": "1 month warranty",
+      "shippingInformation": "Ships in 2 business days",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nora Russell",
+          "reviewerEmail": "nora.russell@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "No return policy",
+      "minimumOrderQuantity": 1,
+      "images": [
+        "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp"
+    },
+    {
+      "id": "5",
+      "title": "Calvin Klein CK One",
+      "description": "A classic unisex fragrance known for its fresh and clean scent. Suitable for everyday wear.",
+      "category": "fragrances",
+      "price": 49.99,
+      "discountPercentage": 0.32,
+      "rating": 4.85,
+      "stock": 16,
+      "tags": [
+        "fragrances",
+        "perfume"
+      ],
+      "brand": "Calvin Klein",
+      "sku": "FRA-CAL-005",
+      "weight": 5,
+      "warrantyInformation": "2 year warranty",
+      "shippingInformation": "Ships in 1-2 business days",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Avery Williamson",
+          "reviewerEmail": "avery.williamson@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "No return policy",
+      "minimumOrderQuantity": 1,
+      "images": [
+        "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp"
+    },
+    {
+      "title": "another one",
+      "price": 20,
+      "stock": 5,
+      "category": "others",
+      "brand": "new",
+      "description": "ablablablabablabalbalbalbalablabalablablabalabalb jskadnksja nfkdls f jkadask d kjsafnd jnfksd nsf",
+      "thumbnail": "https://fmcdn.alqaheranews.net/937acac0-3359-11f1-ad55-69914086fb75-file-1775659524452-11658892?&w=700&compress=80&gravity=face",
+      "sellerId": "seller001",
+      "rating": 0,
+      "reviews": [],
+      "tags": [],
+      "discountPercentage": 0,
+      "minimumOrderQuantity": 1,
+      "images": [
+        "https://fmcdn.alqaheranews.net/937acac0-3359-11f1-ad55-69914086fb75-file-1775659524452-11658892?&w=700&compress=80&gravity=face"
+      ],
+      "id": "0O3VsX252f0"
+    }
+  ],
+  "users": [
+    {
+      "name": "kareem",
+      "email": "test1@email.com",
+      "password": "Test1@123",
+      "phone": "102030",
+      "address": "tanta",
+      "role": "customer",
+      "isActive": true,
+      "id": "2C9uIuZTCzM",
+      "wishlist": []
+    },
+    {
+      "id": "admin001",
+      "name": "Admin",
+      "email": "admin@store.com",
+      "password": "admin123",
+      "phone": "0000000000",
+      "address": "Admin HQ",
+      "role": "admin",
+      "isActive": true,
+      "wishlist": []
+    },
+    {
+      "id": "seller001",
+      "name": "Seller",
+      "email": "seller@store.com",
+      "password": "seller123",
+      "phone": "0000000000",
+      "address": "Seller HQ",
+      "role": "seller",
+      "isActive": true,
+      "wishlist": [
+        "3"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "userId": "2C9uIuZTCzM",
+      "items": [
+        {
+          "productId": "2",
+          "title": "Eyeshadow Palette with Mirror",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+          "price": 19.99,
+          "quantity": 2
+        },
+        {
+          "productId": "3",
+          "title": "Powder Canister",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+          "price": 14.99,
+          "quantity": 1
+        }
+      ],
+      "total": 54.97,
+      "status": "delivered",
+      "paymentMethod": "cash",
+      "address": "tanta",
+      "date": "2026-06-01T12:06:51.622Z",
+      "id": "A54XAXORvfs"
+    },
+    {
+      "userId": "seller001",
+      "items": [
+        {
+          "productId": "2",
+          "title": "Eyeshadow Palette with Mirror",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+          "price": 19.99,
+          "quantity": 1
+        },
+        {
+          "productId": "3",
+          "title": "Powder Canister",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+          "price": 14.99,
+          "quantity": 2
+        },
+        {
+          "productId": "4",
+          "title": "Red Lipstick",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp",
+          "price": 12.99,
+          "quantity": 1
+        }
+      ],
+      "total": 62.96,
+      "status": "pending",
+      "paymentMethod": "paypal",
+      "address": "Seller HQ",
+      "date": "2026-06-01T19:21:37.852Z",
+      "id": "2mfclAPY8jo"
+    },
+    {
+      "userId": "seller001",
+      "items": [
+        {
+          "productId": "2",
+          "title": "Eyeshadow Palette with Mirror",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+          "price": 19.99,
+          "quantity": 1
+        },
+        {
+          "productId": "3",
+          "title": "Powder Canister",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+          "price": 14.99,
+          "quantity": 2
+        },
+        {
+          "productId": "4",
+          "title": "Red Lipstick",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp",
+          "price": 12.99,
+          "quantity": 1
+        }
+      ],
+      "total": 62.96,
+      "status": "pending",
+      "paymentMethod": "paypal",
+      "address": "Seller HQ",
+      "date": "2026-06-01T19:21:43.088Z",
+      "id": "nHpBPIcWJrY"
+    },
+    {
+      "userId": "seller001",
+      "items": [
+        {
+          "productId": "5",
+          "title": "Calvin Klein CK One",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp",
+          "price": 49.99,
+          "quantity": 1
+        }
+      ],
+      "total": 49.99,
+      "status": "pending",
+      "paymentMethod": "cash",
+      "address": "Seller HQ",
+      "date": "2026-06-01T20:14:17.106Z",
+      "id": "JKVdgT3aatQ"
+    },
+    {
+      "userId": "seller001",
+      "items": [
+        {
+          "productId": "1",
+          "title": "Essence Mascara Lash Princess",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+          "price": 9.99,
+          "quantity": 1
+        }
+      ],
+      "total": 9.99,
+      "status": "pending",
+      "paymentMethod": "paypal",
+      "address": "Seller HQ",
+      "date": "2026-06-01T20:17:07.738Z",
+      "id": "OXZTdlpqBtg"
+    },
+    {
+      "userId": "seller001",
+      "items": [
+        {
+          "productId": "1",
+          "title": "Essence Mascara Lash Princess",
+          "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+          "price": 9.99,
+          "quantity": 1
+        }
+      ],
+      "total": 9.99,
+      "status": "pending",
+      "paymentMethod": "paypal",
+      "address": "Seller HQ",
+      "date": "2026-06-01T20:17:11.163Z",
+      "id": "ySQ8_TFDz2k"
+    }
+  ],
+  "cartItems": [
+    {
+      "productId": "2",
+      "title": "Eyeshadow Palette with Mirror",
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+      "price": 19.99,
+      "quantity": 56,
+      "userId": 0,
+      "id": "eYRbBL4rmH4"
+    },
+    {
+      "productId": "3",
+      "title": "Powder Canister",
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+      "price": 14.99,
+      "quantity": 6,
+      "userId": 0,
+      "id": "iGgvVQ4wm6I"
+    },
+    {
+      "productId": "1",
+      "title": "Essence Mascara Lash Princess",
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+      "price": 9.99,
+      "quantity": 1,
+      "userId": "2C9uIuZTCzM",
+      "id": "vUp2IQpLEFI"
+    },
+    {
+      "productId": "2",
+      "title": "Eyeshadow Palette with Mirror",
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+      "price": 19.99,
+      "quantity": 1,
+      "userId": "2C9uIuZTCzM",
+      "id": "JL7VuRvPhek"
+    },
+    {
+      "productId": "3",
+      "title": "Powder Canister",
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+      "price": 14.99,
+      "quantity": 1,
+      "userId": "2C9uIuZTCzM",
+      "id": "J7nN4bvjQ58"
+    }
+  ],
+  "wishlist": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
